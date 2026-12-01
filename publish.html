@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Open GitHub Pages settings, choose the main branch and root folder, and open the website.">
+<title>Publish with GitHub Pages | GitHub Starter Quest</title>
+<link rel="stylesheet" href="styles.css">
+<script src="quest.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><nav class="wrap" aria-label="Main navigation"><a class="brand" href="index.html"><img src="techforward-logo.png" alt="" width="36" height="36">GitHub <span>Starter Quest</span></a><div class="links"><a href="index.html">Home</a> <a href="account.html">Account</a> <a href="repository.html">Repository</a> <a href="homepage.html">Homepage</a> <a href="publish.html" aria-current="page">Publish</a></div></nav></header>
+<main id="main" tabindex="-1">
+<div class="wrap lesson"><div class="lesson-heading"><h1>Publish with GitHub Pages</h1></div><img class="diagram" src="publish-github-workflow.png" width="850" height="500" alt="Open GitHub Pages settings, choose the main branch and root folder, and open the website."><article><h2>GitHub Pages publishing settings</h2><ol><li>Open <strong>Settings → Pages</strong> in your repository.</li><li>Under <strong>Build and deployment</strong>, choose <strong>Deploy from a branch</strong>.</li><li>Select <code>main</code> and <code>/(root)</code>, then select <strong>Save</strong>.</li><li>When deployment finishes, select <strong>Visit site</strong> to open your website.</li></ol><details><summary>What if I get a 404?</summary><p>Give the first deployment a few minutes. Check that index.html is in the repository root and Settings → Pages shows main and /(root).</p></details><a class="button primary practice-link" href="#address">Find your site address</a></article></div><section class="learning" id="address"><div class="wrap activity"><div><h2>Find your GitHub Pages address</h2><p>Use your GitHub username to get both links for a user site. Verify the published address in GitHub Pages settings.</p></div>
+<form id="site-form"><label for="username">GitHub username</label><input id="username" name="username" required maxlength="39" pattern="[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*" aria-describedby="username-hint"><p class="note" id="username-hint">Use letters, numbers, and single hyphens between characters.</p><div class="actions"><button class="primary" type="submit">Build my links</button><button type="reset">Reset</button></div><div id="site-result" role="status" tabindex="-1"></div><noscript><p>Enable JavaScript or open Settings → Pages for your published address.</p></noscript></form></div></section>
+</main>
+<footer class="wrap"><p>GitHub Starter Quest</p><ul aria-label="Further reading"><li><a href="https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github">GitHub account guide</a></li><li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site">GitHub Pages site guide</a></li><li><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">GitHub Pages publishing guide</a></li></ul></footer>
+</body>
+</html>
+
