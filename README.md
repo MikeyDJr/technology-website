@@ -1,15 +1,21 @@
-# GitHub Starter Quest
+# PloTwistMikey Gaming Hub
 
-[Visit GitHub Starter Quest](https://mikeydjr.github.io/technology-website/).
+[Play the live gaming hub](https://mikeydjr.github.io/technology-website/).
 
-This Module 5 draft adapts the Module 1 job aid into four beginner lessons. The live class website uses a GitHub Pages project URL. The lessons teach the personal user-site setup shown in the job aid.
+A Module 5 website draft built in HTML, CSS, and JavaScript.
 
-## Module 5 self-review
+## Peer review notes
 
-| Checklist area | Evidence |
+| Requirement | Draft evidence |
 | --- | --- |
-| Project deliverables | Home and four content pages, shared external CSS, a logo and four instructional images, lists, an HTML comparison table, at least three external links, and a JavaScript form. |
-| Navigation and layout | Every page has the same five links, a home-linked logo, a 46-pixel menu target, and a next-step action. Content stacks on narrow screens. |
-| Accessibility | Heading hierarchy, skip link, visible keyboard focus, diagram alternative text, labeled form, native validation, status feedback, and no time limits or autoplay. |
-| SEO | Unique titles and descriptions, relevant headings, descriptive image filenames, alternative text, descriptive internal links, and a link from this repository to the website. |
-| Wireframe | [Desktop and mobile wireframe](starter-quest-wireframe.png). |
+| Five pages | Home, Game Lab, Quiz, Poll, Gear Guide |
+| Interactivity | Original memory game, scored quiz with feedback, local playstyle vote, and expandable gear explanations |
+| Required HTML | Heading hierarchy, lists, labeled forms, and a comparison table |
+| Images and layout | Logo and three illustrations, alt text, responsive grid, and one shared external stylesheet |
+| Accessibility | Skip link, keyboard-operable controls, focus indicators, status feedback, and no time limit for player input |
+| SEO | Topic titles, unique descriptions, heading hierarchy, descriptive filenames and alt text, internal links, and responsive design |
+| Links | ESRB, Game Accessibility Guidelines, and MDN. This README links back to the live site. |
+| Wireframe | [Desktop and mobile layouts](gaming-wireframe.png) |
+
+The poll stores one selection in the current browser. It models voting and changing a vote without a server or cross-visitor totals.
+
