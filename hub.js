@@ -1,3 +1,29 @@
+const textSize = document.querySelector("#text-size");
+if (textSize) {
+  const storageKey = "plotwist-text-size";
+  const sizes = [...textSize.options].map((option) => option.value);
+  let savedSize;
+  try {
+    savedSize = localStorage.getItem(storageKey);
+  } catch {
+    // The control still works when browser storage is unavailable.
+  }
+  if (sizes.includes(savedSize)) {
+    textSize.value = savedSize;
+    document.documentElement.dataset.textSize = savedSize;
+  }
+  textSize.closest(".reading-settings").hidden = false;
+  textSize.addEventListener("change", () => {
+    const size = textSize.value;
+    document.documentElement.dataset.textSize = size;
+    try {
+      localStorage.setItem(storageKey, size);
+    } catch {
+      // The selected size still applies on this page.
+    }
+  });
+}
+
 const quiz = document.querySelector("#quiz");
 if (quiz) {
   const key = [{"id":"fps","correct":0,"why":"FPS counts how many frames are displayed per second."},{"id":"coop","correct":1,"why":"Co-op means players work together toward a goal."},{"id":"captions","correct":2,"why":"Subtitles display spoken dialogue as text."}];

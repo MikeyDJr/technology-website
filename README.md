@@ -19,3 +19,11 @@ A Module 5 website draft built in HTML, CSS, and JavaScript.
 
 The poll stores one selection in the current browser. It models voting and changing a vote without a server or cross-visitor totals.
 
+## Peer review revisions
+
+- Added a keyboard-accessible text-size selector on all five pages. The browser remembers your selection across pages.
+- Added descriptive logo alt text and a clear Home label for the logo link.
+- Renamed the Gear Guide column to “Options.”
+- Added labeled Instagram and TikTok icons to every footer.
+
+The live-site link at the top of this README is a backlink from the GitHub repository to GitHub Pages.
